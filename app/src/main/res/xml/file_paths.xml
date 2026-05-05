@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- save photos under filesDir/covers -->
+    <files-path name="covers" path="covers/" />
+    <!-- cache location if ever switch -->
+    <cache-path name="images" path="images/" />
+</paths>
