@@ -55,6 +55,7 @@ Any additional third-party libraries used in this project are documented here wi
 **Assignment:** Assignment 2 – Pocket Library App  
 **Semester:** 2025, Semester 2
 
-<img width="559" height="1250" alt="screenshot1" src="https://github.com/user-attachments/assets/fc134aa5-9903-416c-8ebd-cda28afcbed3" />
-
-<img width="558" height="1251" alt="screenshot2" src="https://github.com/user-attachments/assets/6db19acb-0f8f-4097-b966-1dcc1607ccbd" />
+<p align="center">
+  <img width="559" height="1250" alt="screenshot1" src="https://github.com/user-attachments/assets/fc134aa5-9903-416c-8ebd-cda28afcbed3" />
+  <img width="558" height="1251" alt="screenshot2" src="https://github.com/user-attachments/assets/6db19acb-0f8f-4097-b966-1dcc1607ccbd" />
+</p>
